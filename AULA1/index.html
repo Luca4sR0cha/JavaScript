@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Aula 01 - Javascript</title>
+</head>
+
+<body>
+    <div class="logo">
+        <img src="img/senai.png" alt="Logo do Senai" id="logo">
+    </div>
+
+    <div class="inicio">
+        <h1>Javascript</h1>
+        <p class="subtitle">Estrutura, Sintaxe e Regras do Jogo</p>
+    </div>
+
+    <div id="cards">
+        <div class="card">
+            <h3>Saudação</h3>
+            <input type="text" id="inputNome" placeholder="Digite seu nome...">
+            <button onclick="exibirSaudacao()">Executar JS</button>
+            <p id="mensagemSaudacao">O resultado aparece aqui</p>
+        </div>
+
+        <div class="card">
+            <h3>Calculadora
+                <div class="input-group">
+                    <input type="number" id="num1" value="5">
+                    <span>+</span>
+                    <input type="number" id="num2" value="5">
+                </div>
+                <button onclick="calcularSoma()">Soma Números</button>
+                <p id="resultadoSoma">Resultado: ?</p>
+        </div>
+        <script src="js/script.js"></script>
+    </div>
+
+</body>
+
+</html>
